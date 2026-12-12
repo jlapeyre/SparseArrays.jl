@@ -10,9 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         version:
-          - 'lts'
-          - '1'
-          - 'pre'
+          - '1.8'
         os:
           - ubuntu-latest
         arch:
